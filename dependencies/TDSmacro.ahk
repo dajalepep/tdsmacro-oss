@@ -467,7 +467,7 @@ class TDSmacro {
             }
             if (ticketsleft > this.timescaleUntil) {
                 Click(970, 630)
-                Sleep(100)
+                Sleep(3000)
                 Click(xconstant, 1000)
                 Sleep(100)
                 Click(xconstant, 1000)
