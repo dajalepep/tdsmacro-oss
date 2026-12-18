@@ -1044,7 +1044,7 @@ class TDSmacro {
             if (this.LoopTimeout(loopStartedAt) == true) {
                 return
             }
-            if (this.Find(this.inventoryimg, 0.15, 0.05, 700, 840, 740, 880==true OR InStr(this.OcrWindowRead(720,815,850,875).Text,"Inventory")==true)) {
+            if (this.Find(this.inventoryimg, 0.15, 0.05, 700, 840, 740, 880)==true OR InStr(this.OcrWindowRead(720,815,850,875).Text,"Inventory")==true) {
                 break
             }
             if (isTriumph==true) {
