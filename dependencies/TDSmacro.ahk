@@ -1108,11 +1108,14 @@ class TDSmacro {
         SendText(this.ArrayAutoCorrectSearch(this.map,this.maps)[1])
         Sleep(250)
         Click(782, 339)
-        Sleep(400)
+        Sleep(325)
 
-        if (InStr(this.OcrWindowRead(810,245,1110,265).Text, "Map is already")!=0) {
-            this.Rejoin()
-            return
+        Loop this.iterativeReads {
+            Sleep(50)
+            if (InStr(this.OcrWindowRead(810,245,1110,265).Text, "Map is already")!=0) {
+                this.Rejoin()
+                return
+            }
         }
 
         Send("{s Down}")
@@ -1207,7 +1210,7 @@ class TDSmacro {
             }
             Sleep(50)
         }
-        ;Click(350,255) <- cuz event ended xd
+        Click(350,255)
         cache := this.ArrayAutoCorrectSearch(this.gamemode,this.gamemodes)
         if (cache[1] = this.gamemodes[3]) {
             cache := this.survivalPositionLookup[this.ArrayAutoCorrectSearch(this.survivalmode,this.survivalmodes)[3]] 
