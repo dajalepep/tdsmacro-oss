@@ -457,7 +457,7 @@ class TDSmacro {
                 break
             }
             Sleep(50)
-            result := this.OcrWindowRead(820,410,1110,700)
+            result := this.OcrWindowRead(915,548,945,570)
             pos := InStr(result.Text, "You have ")
             if (pos != 0) {
                 try {
